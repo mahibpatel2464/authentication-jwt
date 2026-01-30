@@ -1,0 +1,21 @@
+Authentication means checking if a user is real before giving access to a system.
+
+👉 Example: Logging into Instagram with username and password.
+
+flowchart:
+
+[User Login]
+      ↓
+[Send Username & Password]
+      ↓
+[Server Verifies User]
+      ↓
+[Generate JWT Token]
+      ↓
+[Token Sent to User]
+      ↓
+[User Sends Token with Requests]
+      ↓
+[Server Validates Token]
+      ↓
+[Access Granted]
